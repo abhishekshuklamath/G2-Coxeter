@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite the paper listed below."
+title: "G2-Coxeter-surfaces: computations for a paper on the G2 Coxeter Deligne-Lusztig surfaces"
+type: software
+license: MIT
+date-released: 2026-12-08
+authors:
+  - family-names: Shukla
+    given-names: Abhishek
+    affiliation: "Simon Fraser University"
+references:
+  - type: article
+    title: "The G2 Coxeter Deligne-Lusztig surfaces are counterexamples to Shioda's conjecture in every positive characteristic"
+    authors:
+      - family-names: Shukla
+        given-names: Abhishek
+    year: 2026
+    notes: "Preprint."
