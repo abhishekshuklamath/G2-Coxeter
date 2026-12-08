@@ -1,0 +1,8 @@
+(b) p odd: identity in F_{q^4}[y0,y1,y2]
+  q = 3: identity holds: True; substitution invertible (det != 0): True; mu^(q^2-1) == -1 (so mu not in F_{q^2}): True
+  q = 5: identity holds: True; substitution invertible (det != 0): True; mu^(q^2-1) == -1 (so mu not in F_{q^2}): True
+  q = 9: identity holds: True; substitution invertible (det != 0): True; mu^(q^2-1) == -1 (so mu not in F_{q^2}): True
+(a) p = 2: identity in F_2[x,y,z]
+  q = 2: identity holds: True
+  q = 4: identity holds: True
+  q = 8: identity holds: True

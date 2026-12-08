@@ -1,0 +1,19 @@
+q = 3 over F_3
+saturated ideal: Krull dim of S/I = 3 (affine cone of a surface)
+Hilbert polynomial of S/I: 26*t^2 - 78*t + 78
+Hilbert function of S/I, d = 0..12: [1, 7, 27, 77, 174, 330, 546, 806, 1118, 1482, 1898, 2366, 2886]
+random coordinate change applied; l = x6 is a nonzerodivisor on S/I: (I : l) == I
+t = 8: nonzero dims of H^0_m(S/(I+l^t))_j : {12: 8, 13: 8}
+top degree 13 < 2t = 16, so H^1_m(S/I)_d = H^0_m(S/(I+l^t))_{d+t}
+nonzero dims of H^1_m(S/I)_d: {4: 8, 5: 8}
+d = 0: dim (S/I)_d = 1, dim H^1_m(S/I)_d = 0, h^0(O_W(d)) = 1, chi(O_W(d)) = 78
+d = 1: dim (S/I)_d = 7, dim H^1_m(S/I)_d = 0, h^0(O_W(d)) = 7, chi(O_W(d)) = 26
+d = 2: dim (S/I)_d = 27, dim H^1_m(S/I)_d = 0, h^0(O_W(d)) = 27, chi(O_W(d)) = 26
+d = 3: dim (S/I)_d = 77, dim H^1_m(S/I)_d = 0, h^0(O_W(d)) = 77, chi(O_W(d)) = 78
+d = 4: dim (S/I)_d = 174, dim H^1_m(S/I)_d = 8, h^0(O_W(d)) = 182, chi(O_W(d)) = 182
+d = 5: dim (S/I)_d = 330, dim H^1_m(S/I)_d = 8, h^0(O_W(d)) = 338, chi(O_W(d)) = 338
+d = 6: dim (S/I)_d = 546, dim H^1_m(S/I)_d = 0, h^0(O_W(d)) = 546, chi(O_W(d)) = 546
+
+RESULT: h^0(O_{W_3}(3)) = 77 (cubic forms: 77 = 84 - 7 vanishing on W_3);
+        H^1_m(S/I)_3 = 0, so every section of O_{W_3}(3) = K_{W_3} is the restriction of a cubic.
+total time 62.2 s
